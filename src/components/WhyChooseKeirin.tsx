@@ -25,7 +25,7 @@ const WhyChooseKeirin: React.FC = () => {
     },
     {
       title: 'Quality as a Lifestyle',
-      description: 'Quality isn\'t an afterthought—it\'s embedded in everything we do, from design to delivery.'
+      description: 'Quality isn\'t an afterthought it\'s embedded in everything we do, from design to delivery.'
     },
     {
       title: 'Proactive Risk Management',
@@ -51,10 +51,10 @@ const WhyChooseKeirin: React.FC = () => {
           ))}
         </div>
 
-        <div className="why-cta">
+        {/* <div className="why-cta">
           <p>Operating across global markets and serving industries such as healthcare, telecom, and enterprise IT, Keirin continues to expand its footprint by helping businesses innovate, transform, and succeed in the digital age.</p>
           <button className="cta-button">Get in Touch</button>
-        </div>
+        </div> */}
       </div>
     </section>
   );

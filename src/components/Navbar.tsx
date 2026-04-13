@@ -1,12 +1,13 @@
 import React from 'react';
 import '../styles/Navbar.css';
-
+import logo from '../img/logo4.png';
 const Navbar: React.FC = () => {
   return (
     <nav className="navbar">
       <div className="nav-container">
         <div className="navbar-logo">
-          <span className="logo">Keirin</span>
+           <img src={logo} alt="Keirin logo" className="logo-img" />
+            {/* <span className="logo">Keirin</span> */}
         </div>
         
         <ul className="nav-menu">
