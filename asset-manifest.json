@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/keirin-app/static/css/main.d3732e7b.css",
+    "main.js": "/keirin-app/static/js/main.056c3d4c.js",
+    "static/media/logo4.png": "/keirin-app/static/media/logo4.d4d0b6852da3150cbbec.png",
+    "index.html": "/keirin-app/index.html",
+    "main.d3732e7b.css.map": "/keirin-app/static/css/main.d3732e7b.css.map",
+    "main.056c3d4c.js.map": "/keirin-app/static/js/main.056c3d4c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3732e7b.css",
+    "static/js/main.056c3d4c.js"
+  ]
+}
